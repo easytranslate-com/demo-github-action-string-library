@@ -1,0 +1,13 @@
+{
+    "app.name": "Demo Store",
+    "navigation.home": "Home",
+    "navigation.products": "Products",
+    "navigation.cart": "Shopping cart",
+    "navigation.account": "My account",
+    "buttons.save": "Save",
+    "buttons.cancel": "Cancel",
+    "buttons.continue": "Continue",
+    "footer.contact": "Contact us",
+    "footer.privacy": "Privacy policy",
+    "footer.terms": "Terms and conditions"
+}

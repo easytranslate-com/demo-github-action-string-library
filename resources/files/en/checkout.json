@@ -1,0 +1,12 @@
+{
+    "checkout.title": "Checkout",
+    "checkout.shipping_address": "Shipping address",
+    "checkout.billing_address": "Billing address",
+    "checkout.payment_method": "Payment method",
+    "checkout.order_summary": "Order summary",
+    "checkout.place_order": "Place your order",
+    "checkout.success.title": "Thank you for your order!",
+    "checkout.success.message": "Your order has been placed and a confirmation email is on its way.",
+    "errors.required_field": "This field is required",
+    "errors.invalid_email": "Please enter a valid email address"
+}
